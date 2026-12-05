@@ -18,6 +18,7 @@ The toolkit helps agents find relevant principles, implementation resources, UX 
 - `libraries/` — external libraries and tools, grouped by category (for example, `icons/` and `animation-libs/`).
 - `components/` — reusable UI components and component references.
 - `patterns/` — repeatable UX and product patterns.
+- `references/` — visual/product reference sources and the agent search workflow.
 - `references/` — visual/product references with notes about what to learn from them.
 - `workflows/` — repeatable processes for design, implementation, and review.
 - `evals/` — representative tasks and rubrics for checking whether agent output meets the intended quality bar.
