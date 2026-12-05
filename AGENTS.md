@@ -47,6 +47,20 @@ Judge relevance by use case, limitations, platform/framework compatibility, and 
 
 If no suitable entry exists, continue with the active project's existing tools or research a suitable option when research is available. Document a newly discovered reusable resource only when it adds lasting value; do not interrupt implementation for low-value catalog maintenance.
 
+## Visual reference discovery (required for UI work)
+
+Before designing or implementing a meaningful screen, page, component, or user flow, autonomously search for real-world references. Read `references/README.md` first, then use the source guides for [Screen Gallery](references/screen-gallery.md) and [Mobbin](references/mobbin.md).
+
+- Do not wait for the user to provide reference links or ask permission for ordinary read-only searches.
+- Search both sources when accessible; choose focused queries based on the user task, screen, flow, UI element, and target platform.
+- Inspect actual screens and flows, not only thumbnails, titles, tags, or search snippets.
+- Compare multiple products and extract reusable interaction/layout patterns; do not copy a product's branding or blindly reproduce one screen.
+- Adapt findings to the active project's requirements, audience, platform, accessibility needs, and design system.
+- Keep direct links to the specific references that materially informed the result, and briefly state what was learned from them.
+- If Mobbin MCP is available, use it for semantic screen discovery. If it is unavailable, use Mobbin in the available browser. If a source cannot be accessed, continue with the other and state the limitation; never claim an unperformed search.
+- Skip reference search only for purely technical/non-visual tasks, when the user explicitly opts out, or when the relevant references are already supplied.
+
+The full search procedure, query examples, and source-specific guidance live in `references/README.md`.
 ## Design and implementation
 
 - Read applicable principles before making significant UI decisions; do not read every file for every task.
